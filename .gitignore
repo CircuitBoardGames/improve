@@ -1,2 +1,4 @@
 .ci-scope/
 .ci-venv/
+__pycache__/
+*.pyc
