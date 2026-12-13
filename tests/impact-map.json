@@ -1,9 +1,13 @@
 {
  "generated": {
-  "sha": "4e4c2210c0616abeadf410a6e41612e4d45246b3",
-  "time": "2026-12-06T05:10:14Z"
+  "sha": "6bae0780f69d948320d88c5b826937512e6c6b77",
+  "time": "2026-12-13T05:01:41Z"
  },
  "tests": {
+  "tests/test_ci_workflow_takes_no_pr_text.py": [
+   ".forgejo/workflows/python.yml",
+   "tests/test_ci_workflow_takes_no_pr_text.py"
+  ],
   "tests/test_structure.py": [
    ".claude-plugin/marketplace.json",
    ".claude-plugin/plugin.json",
